@@ -1,0 +1,1428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Generated file, do not modify, your changes will be overwritten (use AssetPostprocessor.OnGeneratedCSProject) -->
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace>Unity.Muse.Chat</RootNamespace>
+    <ProjectGuid>{2C75E0AD-8988-C8E2-3452-8D92153820B4}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Unity.Muse.Chat.Editor</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>.</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <DefineConstants>UNITY_6000_0_44;UNITY_6000_0;UNITY_6000;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_MARSHALLING_TESTS;ENABLE_VIDEO;ENABLE_NAVIGATION_OFFMESHLINK_TO_NAVMESHLINK;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;TEXTCORE_1_0_OR_NEWER;EDITOR_ONLY_NAVMESH_BUILDER_DEPRECATED;PLATFORM_STANDALONE_WIN;PLATFORM_STANDALONE;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_AMD;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_USES_EXPLICIT_MEMORY_MANAGER_INITIALIZER;PLATFORM_SUPPORTS_WAIT_FOR_PRESENTATION;PLATFORM_SUPPORTS_SPLIT_GRAPHICS_JOBS;ENABLE_MONO;NET_4_6;NET_UNITY_4_8;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_INPUT_SYSTEM;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;TEXTCORE_TEXT_ENGINE_1_5_OR_NEWER;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_EDITOR_ONLY_COMPILATION</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169;USG0001</NoWarn>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169;USG0001</NoWarn>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoConfig>true</NoConfig>
+    <NoStdLib>true</NoStdLib>
+    <AddAdditionalExplicitAssemblyReferences>false</AddAdditionalExplicitAssemblyReferences>
+    <ImplicitlyExpandNETStandardFacades>false</ImplicitlyExpandNETStandardFacades>
+    <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ProjectTypeGuids>{E097FAD1-6243-4DAD-9C02-E9B9EFC3FFC1};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <UnityProjectGenerator>Package</UnityProjectGenerator>
+    <UnityProjectGeneratorVersion>2.0.22</UnityProjectGeneratorVersion>
+    <UnityProjectGeneratorStyle>Legacy</UnityProjectGeneratorStyle>
+    <UnityProjectType>Editor:5</UnityProjectType>
+    <UnityBuildTarget>StandaloneWindows64:19</UnityBuildTarget>
+    <UnityVersion>6000.0.44f1</UnityVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Analyzer Include="C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\6000.0.44f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
+    <Analyzer Include="C:\6000.0.44f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
+    <Analyzer Include="C:\6000.0.44f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
+    <Analyzer Include="C:\Users\RODRIGO\UnityProjects\ToyMakerCurse2D_Prototype\Library\PackageCache\com.unity.muse.common@b1b2a854b73e\ThirdParty\AppUI\Runtime\SourceGenerators\netstandard2.0\EnumToLowerCase.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\FixAmbiguousReference.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\StaticDataBasedContextRetrievalBuilder.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\ContextVisualElementRegistry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\IContextReferenceVisualElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\PopNotificationIconType.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\VisualElementExtensions.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\CodeSyntaxHighlight.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\Inspiration\MuseChatInspirationEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\PopupNotification.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\SceneHierarchyExtractor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Plugins\PluginToolbox.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\LiteralInlineRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\BuiltinOverrides\ShaderOverrides.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatContextEntryExtensions.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementValidatedCodeBlock.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IOrganizationIdProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementCodeBlock.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\BuiltinOverrides\AudioManagerOverrides.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Backend\IAssistantBackend.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\SmartContextToolbox.ContextSelection.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\ConsoleContextSelection.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ServerCompatibility\ServerCompatibilityNotifications.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\ChatCommandTypes.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.Context.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\MarkdownAPI.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\CacheUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\ContextRetrievalHelpers.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Agent\RunCommandMessageUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\ChatLinkInlineParser.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\IMuseChatHost.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\MuseChatHistoryBlackboard.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseConversation.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\SerializationOverride.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\ViewCache.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeExportUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\ServerMessageJsonConverter.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\ChatCommands.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\SyntaxTreeUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.CodeRepairer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\IModel.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\ChatCommandParser.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\SourceBlock.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\RoutesPopupEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\ChatCommandHandler.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseChatView_notifications.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseChatNotificationBanner.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatInspiration.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\UnityObjectContextSelection.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\ContextViewUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.ServerCompatibilityProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromClient\ChatRequestV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\AssemblyInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementWrapper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\StringUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\IFunctionSource.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Agent\AgentRunCommand.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatDataUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromClient\CapabilitiesResponseV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\HackyModelChecker.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\InternalLog.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.ConversationManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.Repair.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\FunctionCallingUtilities.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementSourceEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\GameObjectExtensions.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromServer\DiscussionInitializationV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.History.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\TypeDef.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\CommandDisplayTemplate.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementRunExecutionEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IInspirationManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromServer\ChatResponseFragmentV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ServerCompatibility\ServerCompatibilityChanges.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\HistoryModificationType.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.ChatManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\ContextRetrievalTools.AssetHelpers.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\SerializationObjectJsonAdapter.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\SharedDisplayTemplates.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ContextElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ServerCompatibility\ServerCompatibilityNotSupportedNotificationView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\BuiltinOverrides\FontOverrides.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\CodeCommand.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Agent\RunCommandInterpreter.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\ContextUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\StaticDataBasedContextRetrievalBuilder.Selector.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IServerCompatibilityProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeBlock\ValidatorUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MuseChatStreamHandler.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\AdaptiveListViewEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.OrganizationIdProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\SelectionPopup.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MusingElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\ArrayUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\AdaptiveListView_scrolling.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPIException.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementRunCommandEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\IContextRetrievalBuilder.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\BuiltinOverrides\AnimationClipOverrides.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\StyleCache.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\BuiltinOverrides\PlayerSettingsOverrides.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\ClassCodeTextDefinition.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\RunCommand.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromClient\FunctionCallResponseV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\ProjectStructureExtractor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromServer\ChatInitializationV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MuseMessageIdType.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\ChatUIUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\MuseChatImage.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\PlaybackEvent.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\History\HistoryPanel.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\History\HistoryPanelEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\MuseChatConstants.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementResponse.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\EnumDef.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementSystem.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\Inspiration\MuseChatInspirationPanel.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\SerializationOverrideUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Backend\AssistantWebSocketBackend.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\IFunctionToolboxSelector.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\CSharpFixProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\SerializationOverrideProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.Prompt.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\IContextSelection.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Backend\AssistantWebBackend.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\FixMissingSquareBracket.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\SmartContextToolbox.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\AttributeBasedFunctionSource.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\FunctionToolbox.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseConversationInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatContextEntry.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\ParagraphRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\FixMissingImports.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IConversationManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ServerCompatibility\ServerCompatibilityDeprecatedNotificationView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementRunExecutionBlock.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\MuseFunctionType.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseMessageId.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.Orchestration.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseMessage.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\ContextBuilder.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ServerCompatibility\ServerCompatibilityTracker.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\ErrorTranslator.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IBetaEntitlementProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeBlock\CodeBlockValidator.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\ListBlockRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\FixMissingBrace.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\PublicMethodCallWalker.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\RoutesPopup.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\ContextRetrievalTools.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseChatView_context.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IFeedbackManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\CodeInlineBlockRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Workflows\ChatWorkflow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\MuseChatWindow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\SelectionElement.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IChatManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\HtmlEntityInlineRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MessageFeedback.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\EmphasisInlineRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\MarkupUtil.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.BetaEntitlementProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseChatView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\BuiltinOverrides\MeshOverrides.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MuseChatSelection.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\ContextRetrievalBuilderAttribute.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MuseChatEnvironment.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\CommandContext\CommandContextToolbox.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.SmartContextManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Agent\RunCommandPlugin.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\ISerializationOverride.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MuseChatState.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseChatView_dragDrop.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.Inspiration.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatContextType.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.InspirationManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UnityDataUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\CachedFunction.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\FunctionCalling\FunctionCache.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UserSessionState.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MessageUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Temporary\WebSocketUnityWebRequestWrapper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\MuseChatAssetModificationProcessors.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\ISmartContextManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementPluginButton.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\HtmlInlineRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseConversationPanel.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromServer\CapabilitiesRequestV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\WebAPI.FeedbackManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatUpdateType.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ManagedTemplate.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\FixMissingParenthesis.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebApi\IRepairManager.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Temporary\WebSocketDownloadHandlerWrapper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Backend\AssistantNullBackend.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\AdaptiveListView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\ChatMarkdownRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\PluginsContainerRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\LineBreakInlineRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\DynamicAssemblyBuilder.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Assistant.Conversation.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\FencedCodeBlockRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseChatUpdateData.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\ISerializationOverrideProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Utils\DateTimeExtensions.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ServerCompatibility\ServerCompatibilityText.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Commands\AskCommand.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementRunCommandBlock.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementUser.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseInspirationId.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Data\MuseConversationId.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\ListItemBlockRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\PopupTracker.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementBase.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Utils\UXLoader.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\WebSocketApi\Models\FromServer\FunctionCallRequestV1.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\CodeAnalyze\FixMissingSemicolon.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Context\SmartContext\StaticPropertyExtractor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Markup\Renderers\LinkInlineRenderer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\ServerCompatibility\ServerCompatibility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatDropZone.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\Serialization\SerializationOverrideAttribute.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\MuseTextField.cs" />
+    <Compile Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Scripts\UI\Components\ChatElements\ChatElementPluginBlock.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatSharedLight.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementPluginButton.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementRunCommandBlock.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementPluginBlock.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\SelectionPopup.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementSystem.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementResponse.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MuseConversationPanel.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementUser.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementSourceEntry.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\RoutesPopupEntry.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\SelectionPopup.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MuseChatNotificationBanner.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ContextElement.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\Unity.Muse.Chat.Editor.asmdef" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementSystem.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatSharedDark.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\SelectionElement.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementPluginBlock.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatDropZone.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\RoutesPopup.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\HistoryPanel.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatView.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MuseChatView.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementRunExecutionEntry.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementCodeBlock.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\HistoryPanelEntry.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementRunCommandBlock.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementUser.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\CommandPopup.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ContextElement.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MusingElement.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementRunCommandEntry.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\RoutesPopup.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementResponse.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MuseTextField.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementRunCommandEntry.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\PopupNotification.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatNotificationBanner.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementSourceEntry.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatInspirationPanel.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementRunExecutionEntry.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\SelectionElement.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\HistoryPanelEntry.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MusingElement.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementWrapper.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatDropZone.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\HistoryPanel.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementPluginButton.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\PopupNotification.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementCodeBlock.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\ChatElementRunExecutionBlock.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatShared.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseChatInspirationEntry.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementShared.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementWrapper.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MuseChatInspirationEntry.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseTextField.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\MuseConversationPanel.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\CommandListItem.uxml" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Styles\ChatElementRunExecutionBlock.uss" />
+    <None Include="Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Editor\UI\Views\MuseChatInspirationPanel.uxml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AMDModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AMDModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ARModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ARModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AndroidJNIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AnimationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.AudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClothModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterInputModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClusterInputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterRendererModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClusterRendererModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ContentLoadModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ContentLoadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.CrashReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DSPGraphModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.DSPGraphModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.DirectorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.GameCenterModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GraphicsStateCollectionSerializerModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.GraphicsStateCollectionSerializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HierarchyCoreModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.HierarchyCoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.HotReloadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputForUIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputForUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.LocalizationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MarshallingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.MarshallingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MultiplayerModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.MultiplayerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.NVIDIAModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.NVIDIAModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.PerformanceReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PropertiesModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.PropertiesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ScreenCaptureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ShaderVariantAnalyticsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.ShaderVariantAnalyticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.SharedInternalsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.StreamingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubsystemsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.SubsystemsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TLSModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.TilemapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsCommonModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityCurlModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityCurlModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityTestProtocolModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.VRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.VehiclesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VirtualTexturingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.VirtualTexturingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.WindModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEngine.XRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AccessibilityModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AdaptivePerformanceModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.AdaptivePerformanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.BuildProfileModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.BuildProfileModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreBusinessMetricsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreBusinessMetricsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DeviceSimulatorModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.DeviceSimulatorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DiagnosticsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.DiagnosticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.EditorToolbarModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.EditorToolbarModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.EmbreeModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.EmbreeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphViewModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.GraphViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphicsStateCollectionSerializerModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.GraphicsStateCollectionSerializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GridAndSnapModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.GridAndSnapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GridModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.MultiplayerModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.MultiplayerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.Physics2DModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PhysicsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PresetsUIModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.PresetsUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PropertiesModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.PropertiesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.QuickSearchModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.QuickSearchModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SafeModeModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SafeModeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneTemplateModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SceneTemplateModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneViewModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SceneViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.ShaderFoundryModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.ShaderFoundryModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SketchUpModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SketchUpModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpriteMaskModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpriteShapeModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SubstanceModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TerrainModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreFontEngineModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreTextEngineModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextRenderingModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TilemapModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.TilemapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TreeModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.TreeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIAutomationModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIAutomationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIBuilderModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIBuilderModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsSamplesModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsSamplesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UmbraModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UnityConnectModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VFXModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VideoModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.XRModule">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEngine\UnityEditor.XRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.Graphs">
+      <HintPath>C:\6000.0.44f1\Editor\Data\Managed\UnityEditor.Graphs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.WebGL.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\PlaybackEngines\WebGLSupport\UnityEditor.WebGL.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.WindowsStandalone.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\UnityEditor.WindowsStandalone.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="nunit.framework">
+      <HintPath>Library\PackageCache\com.unity.ext.nunit@031a54704bff\net40\unity-custom\nunit.framework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Markdig">
+      <HintPath>Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Plugins\Markdig\Markdig.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Plugins\Markdig\Dependencies\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@74deb55db2a0\Runtime\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis">
+      <HintPath>Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Plugins\CodeAnalysis\Microsoft.CodeAnalysis.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp">
+      <HintPath>Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Plugins\CodeAnalysis\Microsoft.CodeAnalysis.CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Immutable">
+      <HintPath>Library\PackageCache\com.unity.muse.chat@eb5ad52c831e\Plugins\CodeAnalysis\System.Collections.Immutable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="mscorlib">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\mscorlib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Runtime.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Xml.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Numerics.Vectors.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Net.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.IO.Compression.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Microsoft.CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Data.DataSetExtensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Drawing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.IO.Compression.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.Transactions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\Microsoft.Win32.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\netstandard.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.AppContext">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.AppContext.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Buffers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Collections.Concurrent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Collections.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.NonGeneric">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Collections.NonGeneric.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Collections.Specialized.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ComponentModel.Annotations.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ComponentModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.EventBasedAsync">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ComponentModel.EventBasedAsync.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ComponentModel.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ComponentModel.TypeConverter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Console.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.Common">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Data.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Contracts">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.Contracts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Debug">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.Debug.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.FileVersionInfo">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.FileVersionInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.Process.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.StackTrace.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TextWriterTraceListener">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.TextWriterTraceListener.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tools">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.Tools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Diagnostics.TraceSource.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Drawing.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Dynamic.Runtime">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Dynamic.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Calendars">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Globalization.Calendars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Globalization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Globalization.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.DriveInfo">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.FileSystem.DriveInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Watcher">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.FileSystem.Watcher.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.IsolatedStorage">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.IsolatedStorage.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.MemoryMappedFiles">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.MemoryMappedFiles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipes">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.Pipes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.UnmanagedMemoryStream">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.IO.UnmanagedMemoryStream.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Expressions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Linq.Expressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Parallel">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Linq.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Queryable">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Linq.Queryable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Memory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Rtc">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.Http.Rtc.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NameResolution">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.NameResolution.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NetworkInformation">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.NetworkInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Ping">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.Ping.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Requests">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.Requests.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Security">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.Security.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Sockets">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.Sockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebHeaderCollection">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.WebHeaderCollection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets.Client">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.WebSockets.Client.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Net.WebSockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ObjectModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.DispatchProxy">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.DispatchProxy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.Emit.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.ILGeneration">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.Emit.ILGeneration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.Lightweight">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.Emit.Lightweight.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Reflection.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Reader">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Resources.Reader.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.ResourceManager">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Resources.ResourceManager.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Writer">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Resources.Writer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.VisualC">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.CompilerServices.VisualC.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Handles">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Handles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.WindowsRuntime">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Numerics">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Serialization.Formatters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Json">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Serialization.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Serialization.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.Serialization.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Claims">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Claims.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Csp">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Cryptography.Csp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Principal">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.Principal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.SecureString">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Security.SecureString.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Duplex">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ServiceModel.Duplex.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Http">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ServiceModel.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.NetTcp">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ServiceModel.NetTcp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Primitives">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ServiceModel.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Security">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ServiceModel.Security.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Text.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Text.Encoding.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Text.RegularExpressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Overlapped">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.Overlapped.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.Tasks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.Tasks.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Parallel">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.Tasks.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.Thread.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.ThreadPool.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Timer">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Threading.Timer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ValueTuple">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.ValueTuple.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Xml.ReaderWriter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Xml.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlDocument">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Xml.XmlDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlSerializer">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Xml.XmlSerializer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Xml.XPath.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <HintPath>C:\6000.0.44f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Xml.XPath.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TestRunner">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.TestRunner.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TestRunner">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.TestRunner.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Unity.Serialization.csproj">
+      <Project>{774E1B45-9EF4-9EE0-3A57-6CC9A298EA84}</Project>
+      <Name>Unity.Serialization</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.Chat.BackendApi.csproj">
+      <Project>{2A5F4A8B-3ED8-6B5E-C211-A36B131AF48C}</Project>
+      <Name>Unity.Muse.Chat.BackendApi</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.Common.csproj">
+      <Project>{D21F771B-4E56-7B82-2B2C-961F3CE1BE4F}</Project>
+      <Name>Unity.Muse.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.Common.Editor.csproj">
+      <Project>{EEE52B55-EE49-282A-66F3-6F15D0E5A8B4}</Project>
+      <Name>Unity.Muse.Common.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.Chat.AccountHelper.csproj">
+      <Project>{85A47EE1-65C7-100E-B67B-17763FDACB33}</Project>
+      <Name>Unity.Muse.Chat.AccountHelper</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.Chat.Bridge.csproj">
+      <Project>{ED6359E6-3859-2F3B-FF00-73E1F82A8208}</Project>
+      <Name>Unity.Muse.Chat.Bridge</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.Agent.Dynamic.Extension.csproj">
+      <Project>{6DD544C4-1550-9896-EA8E-CD6DAEA489BE}</Project>
+      <Name>Unity.Muse.Agent.Dynamic.Extension</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.Muse.AppUI.csproj">
+      <Project>{A6ADBDDC-112B-AED2-4550-8CA234866836}</Project>
+      <Name>Unity.Muse.AppUI</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
